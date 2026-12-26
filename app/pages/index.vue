@@ -65,8 +65,7 @@
                   <b>Dragon Cave</b> is in
                   <abbr :title="dcIntlTime.offsetNameLong ?? ''">{{
                     dcIntlTime.toFormat('ZZZZ', { locale: 'en-us' })
-                  }}</abbr
-                  >, {{ offsetWording }}
+                  }}</abbr>, {{ offsetWording }}
                 </p>
                 <p>
                   DST will occur on
